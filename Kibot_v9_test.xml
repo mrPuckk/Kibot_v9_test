@@ -9,7 +9,7 @@
     <textvar name="COMPANY">SQC</textvar>
     <textvar name="DESIGNER">Tuong Phung</textvar>
     <textvar name="FABRICATION_NOTES"/>
-    <textvar name="GIT_HASH_PCB">dcb81c8</textvar>
+    <textvar name="GIT_HASH_PCB">5f81821</textvar>
     <textvar name="GIT_HASH_SCH">6b80bc9</textvar>
     <textvar name="GIT_URL">https://github.com/mrPuckk/Kibot_v9_test</textvar>
     <textvar name="PROJECT_NAME">Kibot_v9_test</textvar>
