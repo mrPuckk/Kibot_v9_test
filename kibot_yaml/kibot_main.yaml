@@ -557,14 +557,14 @@ definitions:
 
   # Metadata ===================================================================
 
-  PROJECT_NAME: Project Name
-  BOARD_NAME: Board Name
+  PROJECT_NAME: Kibot_v9_test
+  BOARD_NAME: Kibott
 
-  COMPANY: Company Name
-  DESIGNER: Author
+  COMPANY: SQC
+  DESIGNER: Tuong Phung
 
   LOGO: 'Logos/dummy_logo.png'
-  GIT_URL: 'https://github.com/nguyen-v/KDT_Hierarchical_KiBot'
+  GIT_URL: 'https://github.com/mrPuckk/Kibot_v9_test'
 
   # Preflight ==================================================================
 
