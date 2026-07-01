@@ -10,7 +10,3 @@ _autosave-*
 *.kicad_prl-bak
 fp-info-cache
 *Zone.Identifier
-kibot_*.kicad_pcb
-kibot_*.kicad_dru
-kibot_*.kicad_prl
-kibot_*.kicad_pro
